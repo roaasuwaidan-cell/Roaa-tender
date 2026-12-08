@@ -4,17 +4,17 @@
   "failures": 0
  },
  "meta": {
-  "core_sha": "65ca499d5e20e93b0af4a0ad067b4c9806940d37",
+  "core_sha": "5f3746c1136bf8fd4bad3a80abcc9cac2be5fe0b",
   "last_list_count": 24,
-  "last_success": "2026-12-08T04:26:26Z",
-  "last_write": "2026-12-08T04:26:26Z"
+  "last_success": "2026-12-08T16:42:00Z",
+  "last_write": "2026-12-08T16:42:00Z"
  },
  "tenders": {
   "NDP01101/26": {
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP01101/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -30,7 +30,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP01104/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -46,7 +46,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP01105/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2250,6 +2250,22 @@
    "title": "INUPCO – تأمين مستلزمات السوق الإلكتروني من خلال منصة",
    "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%85%d9%86-%d8%ae-3/"
   },
+  "NDP1045/26": {
+   "deadline": "",
+   "first_seen": "2026-12-08T16:42:00Z",
+   "id": "NDP1045/26",
+   "last_seen": "2026-12-08T16:42:00Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين بنود أدوية لمنصة السوق الالكتروني من خلال منصة",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d9%84%d9%83%d8%aa%d8%b1-2/"
+  },
   "NDP1046-26": {
    "deadline": "",
    "first_seen": "2026-11-18T10:07:38Z",
@@ -2590,7 +2606,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1094/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2638,7 +2654,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1097/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2670,7 +2686,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1099/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2702,7 +2718,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1102/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2718,7 +2734,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1106/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2734,7 +2750,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1107/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2750,7 +2766,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1108/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2766,7 +2782,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1109/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2782,7 +2798,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1110/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2798,7 +2814,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1111/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2814,7 +2830,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1112/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2830,7 +2846,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1113/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2842,11 +2858,27 @@
    "title": "توريد وتركيب واختبار وتشغيل جهاز ميزان دقيق لمركز الملك عبدالله العالمي للأبحاث الطبية بالرياض",
    "url": "https://www.nupco.com/tender/%d8%aa%d9%88%d8%b1%d9%8a%d8%af-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d9%88%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d9%88%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%ac%d9%87%d8%a7%d8%b2-%d9%85%d9%8a%d8%b2%d8%a7/"
   },
+  "NDP1114/26": {
+   "deadline": "",
+   "first_seen": "2026-12-08T16:42:00Z",
+   "id": "NDP1114/26",
+   "last_seen": "2026-12-08T16:42:00Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "BRACHY THERAPY",
+   "url": "https://www.nupco.com/tender/brachy-therapy/"
+  },
   "NDP1115/26": {
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1115/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2862,7 +2894,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1117/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2878,7 +2910,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1118/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2894,7 +2926,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1119/26",
-   "last_seen": "2026-12-08T04:26:26Z",
+   "last_seen": "2026-12-08T16:42:00Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2905,6 +2937,54 @@
    "status": "",
    "title": "تأمين مستلزمات ومحاليل خاصة بالمختبرات",
    "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d9%88%d9%85%d8%ad%d8%a7%d9%84%d9%8a%d9%84-%d8%ae%d8%a7%d8%b5%d8%a9-%d8%a8%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%a8%d8%b1/"
+  },
+  "NDP1122/26": {
+   "deadline": "",
+   "first_seen": "2026-12-08T16:42:00Z",
+   "id": "NDP1122/26",
+   "last_seen": "2026-12-08T16:42:00Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين مستلزامات طبية منصة السوق الألكتروني",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d8%a7%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84/"
+  },
+  "NDP1123-26": {
+   "deadline": "",
+   "first_seen": "2026-12-08T16:42:00Z",
+   "id": "NDP1123-26",
+   "last_seen": "2026-12-08T16:42:00Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين بنود أدوية لمنصة السوق الالكتروني من خلال منصة",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d9%84%d9%83%d8%aa%d8%b1-3/"
+  },
+  "NDP1124/26": {
+   "deadline": "",
+   "first_seen": "2026-12-08T16:42:00Z",
+   "id": "NDP1124/26",
+   "last_seen": "2026-12-08T16:42:00Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "LOW CURRENT STIMULATOR RELATED TO MONITORING INTRAOPERATIVE NEUROPHYSIOLOGICAL",
+   "url": "https://www.nupco.com/tender/low-current-stimulator-related-to-monitoring-intraoperative-neurophysiological/"
   },
   "NPT0001/23": {
    "deadline": "Tue, 06/06/2023",
