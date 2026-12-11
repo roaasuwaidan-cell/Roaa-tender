@@ -4,10 +4,10 @@
   "failures": 0
  },
  "meta": {
-  "core_sha": "abeead8fdb6490aa74ef4655527d0601d1fff875",
+  "core_sha": "dabbf8be2fd3996bf91d1d40f2e683ac99fc2dbe",
   "last_list_count": 24,
-  "last_success": "2026-12-10T06:52:09Z",
-  "last_write": "2026-12-10T06:52:09Z"
+  "last_success": "2026-12-11T00:08:11Z",
+  "last_write": "2026-12-11T00:08:11Z"
  },
  "tenders": {
   "NDP01101/26": {
@@ -2254,7 +2254,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1045/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2766,7 +2766,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1108/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2782,7 +2782,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1109/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2798,7 +2798,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1110/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2814,7 +2814,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1111/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2830,7 +2830,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1112/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2846,7 +2846,7 @@
    "deadline": "",
    "first_seen": "2026-12-06T13:27:11Z",
    "id": "NDP1113/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2862,7 +2862,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1114/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2878,7 +2878,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1115/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2894,7 +2894,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1117/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2910,7 +2910,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1118/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2926,7 +2926,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1119/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2942,7 +2942,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1122/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2958,7 +2958,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1123-26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2974,7 +2974,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1124/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2990,7 +2990,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1125/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3006,7 +3006,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1126/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3018,11 +3018,27 @@
    "title": "تأمين مستلزمات الأنف والأذن والحنجرة",
    "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d9%86%d9%81-%d9%88%d8%a7%d9%84%d8%a3%d8%b0%d9%86-%d9%88%d8%a7%d9%84%d8%ad%d9%86%d8%ac%d8%b1%d8%a9-4/"
   },
+  "NDP1127/26": {
+   "deadline": "",
+   "first_seen": "2026-12-11T00:08:11Z",
+   "id": "NDP1127/26",
+   "last_seen": "2026-12-11T00:08:11Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين بنود صفرية محاليل المختبرات",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d8%b5%d9%81%d8%b1%d9%8a%d8%a9-%d9%85%d8%ad%d8%a7%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7%d8%aa/"
+  },
   "NDP1128/26": {
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1128/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3038,7 +3054,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1129/26",
-   "last_seen": "2026-12-10T06:52:09Z",
+   "last_seen": "2026-12-11T00:08:11Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3049,6 +3065,70 @@
    "status": "",
    "title": "تأمين بنود مستلزمات طبية – عاجلة",
    "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d8%b9%d8%a7%d8%ac%d9%84%d8%a9/"
+  },
+  "NDP1130/26": {
+   "deadline": "",
+   "first_seen": "2026-12-11T00:08:11Z",
+   "id": "NDP1130/26",
+   "last_seen": "2026-12-11T00:08:11Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين مستلزمات طبية عامة",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d8%a7%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d9%83/"
+  },
+  "NDP1131/26": {
+   "deadline": "",
+   "first_seen": "2026-12-11T00:08:11Z",
+   "id": "NDP1131/26",
+   "last_seen": "2026-12-11T00:08:11Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين مستلزمات الغسيل الكلوي",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%ba%d8%b3%d9%8a%d9%84-%d8%a7%d9%84%d9%83%d9%84%d9%88%d9%8a/"
+  },
+  "NDP1132/26": {
+   "deadline": "",
+   "first_seen": "2026-12-11T00:08:11Z",
+   "id": "NDP1132/26",
+   "last_seen": "2026-12-11T00:08:11Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين مستلزمات العقم",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d9%85/"
+  },
+  "NDP1133/26": {
+   "deadline": "",
+   "first_seen": "2026-12-11T00:08:11Z",
+   "id": "NDP1133/26",
+   "last_seen": "2026-12-11T00:08:11Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين بنود مستلزمات طبية طارئة",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d8%b7%d8%a7%d8%b1%d8%a6%d8%a9/"
   },
   "NPT0001/23": {
    "deadline": "Tue, 06/06/2023",
