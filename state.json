@@ -4,10 +4,10 @@
   "failures": 0
  },
  "meta": {
-  "core_sha": "1c0ecc3e933febe667bd3b406974b5f7740f2edc",
+  "core_sha": "7486c8aa886933bcab04e67f1162aad79c037bd4",
   "last_list_count": 24,
-  "last_success": "2026-12-13T00:05:21Z",
-  "last_write": "2026-12-13T00:05:21Z"
+  "last_success": "2026-12-13T13:26:03Z",
+  "last_write": "2026-12-13T13:26:03Z"
  },
  "tenders": {
   "NDP01101/26": {
@@ -2254,7 +2254,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1045/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2441,6 +2441,22 @@
    "status": "",
    "title": "INUPCO – تأمين بنود أدوية لمنصة السوق الالكتروني من خلال منصة",
    "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d9%84%d9%83%d8%aa%d8%b1-2/"
+  },
+  "NDP1077/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1077/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين بنود أدوية لموسم الحج لعام 1448",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ad%d8%ac-%d9%84%d8%b9%d8%a7%d9%85-1448/"
   },
   "NDP1078/26": {
    "deadline": "",
@@ -2782,7 +2798,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1109/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2862,7 +2878,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1114/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2889,6 +2905,22 @@
    "status": "",
    "title": "INUPCO – تأمين مستلزمات طبية",
    "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9/"
+  },
+  "NDP1116/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1116/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين بنود مستلزمات العيون",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%8a%d9%88%d9%86/"
   },
   "NDP1117/26": {
    "deadline": "",
@@ -2926,7 +2958,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1119/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2938,11 +2970,43 @@
    "title": "تأمين مستلزمات ومحاليل خاصة بالمختبرات",
    "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d9%88%d9%85%d8%ad%d8%a7%d9%84%d9%8a%d9%84-%d8%ae%d8%a7%d8%b5%d8%a9-%d8%a8%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%a8%d8%b1/"
   },
+  "NDP1120/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1120/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين مستلزمات التأهيل والعلاج الطبيعي",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d9%88%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d8%ac-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a/"
+  },
+  "NDP1121/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1121/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين بنود مستلزمات العيون",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%8a%d9%88%d9%86-2/"
+  },
   "NDP1122/26": {
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1122/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2958,7 +3022,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1123-26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2974,7 +3038,7 @@
    "deadline": "",
    "first_seen": "2026-12-08T16:42:00Z",
    "id": "NDP1124/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2990,7 +3054,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1125/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3006,7 +3070,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1126/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3022,7 +3086,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1127/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3038,7 +3102,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1128/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3054,7 +3118,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1129/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3070,7 +3134,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1130/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3086,7 +3150,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1131/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3102,7 +3166,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1132/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3118,7 +3182,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1133/26",
-   "last_seen": "2026-12-13T00:05:21Z",
+   "last_seen": "2026-12-13T13:26:03Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3129,6 +3193,70 @@
    "status": "",
    "title": "تأمين بنود مستلزمات طبية طارئة",
    "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d8%b7%d8%a7%d8%b1%d8%a6%d8%a9/"
+  },
+  "NDP1134/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1134/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين بنود مختبرات السوق الألكتروني عبر",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a/"
+  },
+  "NDP1135/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1135/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين بنود مستلزمات طبية السوق الألكتروني عبر",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d9%83/"
+  },
+  "NDP1136/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1136/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين مستلزمات طبية منصة السوق الألكتروني عبر",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d9%83/"
+  },
+  "NDP1137/26": {
+   "deadline": "",
+   "first_seen": "2026-12-13T13:26:03Z",
+   "id": "NDP1137/26",
+   "last_seen": "2026-12-13T13:26:03Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "INUPCO – تأمين مستلزامات طبية منصة السوق الألكتروني عبر",
+   "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d8%a7%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84-2/"
   },
   "NPT0001/23": {
    "deadline": "Tue, 06/06/2023",
