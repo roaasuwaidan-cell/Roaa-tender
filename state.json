@@ -4,10 +4,10 @@
   "failures": 0
  },
  "meta": {
-  "core_sha": "0b87ba2ba2754b9ef65d6441e46f44685f6b669c",
+  "core_sha": "fab9fa5f05bd28730ab11c2e899e7a36422abaed",
   "last_list_count": 24,
-  "last_success": "2026-12-15T16:47:45Z",
-  "last_write": "2026-12-15T16:47:45Z"
+  "last_success": "2026-12-16T08:03:26Z",
+  "last_write": "2026-12-16T08:03:26Z"
  },
  "tenders": {
   "NDP01101/26": {
@@ -2446,7 +2446,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1077/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2910,7 +2910,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1116/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2974,7 +2974,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1120/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2990,7 +2990,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1121/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3086,7 +3086,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1127/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3118,7 +3118,7 @@
    "deadline": "",
    "first_seen": "2026-12-09T16:38:19Z",
    "id": "NDP1129/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3134,7 +3134,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1130/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3150,7 +3150,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1131/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3166,7 +3166,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1132/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3182,7 +3182,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1133/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3198,7 +3198,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1134/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3214,7 +3214,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1135/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3230,7 +3230,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1136/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3246,7 +3246,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1137/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3262,7 +3262,7 @@
    "deadline": "",
    "first_seen": "2026-12-14T22:35:09Z",
    "id": "NDP1139/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3278,7 +3278,7 @@
    "deadline": "",
    "first_seen": "2026-12-14T22:35:09Z",
    "id": "NDP1140/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3294,7 +3294,7 @@
    "deadline": "",
    "first_seen": "2026-12-14T22:35:09Z",
    "id": "NDP1141/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3310,7 +3310,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1142/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3326,7 +3326,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1144/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3342,7 +3342,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1145/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3358,7 +3358,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1146/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3374,7 +3374,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1147/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3390,7 +3390,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1148/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3406,7 +3406,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1149/26",
-   "last_seen": "2026-12-15T16:47:45Z",
+   "last_seen": "2026-12-16T08:03:26Z",
    "notified": {
     "deadline": "",
     "opening": "",
