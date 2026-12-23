@@ -4,10 +4,10 @@
   "failures": 0
  },
  "meta": {
-  "core_sha": "d4b163897cfec17ca4ba3283d8979902868e5c55",
+  "core_sha": "0dc8bb8f83a5a8274c041ac6d9b162669d095532",
   "last_list_count": 23,
-  "last_success": "2026-12-23T00:27:59Z",
-  "last_write": "2026-12-23T00:27:59Z"
+  "last_success": "2026-12-23T07:13:45Z",
+  "last_write": "2026-12-23T07:13:45Z"
  },
  "tenders": {
   "NDP01101/26": {
@@ -2910,7 +2910,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1116/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2942,7 +2942,7 @@
    "deadline": "",
    "first_seen": "2026-12-07T15:16:00Z",
    "id": "NDP1118/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2974,7 +2974,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1120/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -2990,7 +2990,7 @@
    "deadline": "",
    "first_seen": "2026-12-13T13:26:03Z",
    "id": "NDP1121/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3086,7 +3086,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1127/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3134,7 +3134,7 @@
    "deadline": "",
    "first_seen": "2026-12-11T00:08:11Z",
    "id": "NDP1130/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3310,7 +3310,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1142/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3342,7 +3342,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1145/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3358,7 +3358,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1146/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3374,7 +3374,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1147/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3390,7 +3390,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1148/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3406,7 +3406,7 @@
    "deadline": "",
    "first_seen": "2026-12-15T16:47:45Z",
    "id": "NDP1149/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3422,7 +3422,7 @@
    "deadline": "",
    "first_seen": "2026-12-16T18:56:11Z",
    "id": "NDP1150/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3470,7 +3470,7 @@
    "deadline": "",
    "first_seen": "2026-12-17T14:26:21Z",
    "id": "NDP1153/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3486,7 +3486,7 @@
    "deadline": "",
    "first_seen": "2026-12-17T14:26:21Z",
    "id": "NDP1154/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3502,7 +3502,7 @@
    "deadline": "",
    "first_seen": "2026-12-20T16:08:10Z",
    "id": "NDP1156/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3518,7 +3518,7 @@
    "deadline": "",
    "first_seen": "2026-12-21T15:12:25Z",
    "id": "NDP1157-26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3534,7 +3534,7 @@
    "deadline": "",
    "first_seen": "2026-12-21T15:12:25Z",
    "id": "NDP1158/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3998,7 +3998,7 @@
    "deadline": "Tue, 20/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0018/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "Tue, 20/10/2026",
     "opening": "Wed, 21/10/2026",
@@ -4494,7 +4494,7 @@
    "deadline": "Tue, 27/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0031/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "Tue, 27/10/2026",
     "opening": "Wed, 28/10/2026",
@@ -4510,7 +4510,7 @@
    "deadline": "Sun, 25/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0032/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "Sun, 25/10/2026",
     "opening": "Mon, 26/10/2026",
@@ -4702,7 +4702,7 @@
    "deadline": "",
    "first_seen": "2026-10-25T13:16:26Z",
    "id": "NPT0040/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -4926,7 +4926,7 @@
    "deadline": "الأربعاء, 28/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0048/26",
-   "last_seen": "2026-12-23T00:27:59Z",
+   "last_seen": "2026-12-23T07:13:45Z",
    "notified": {
     "deadline": "الأربعاء, 28/10/2026",
     "opening": "الخميس, 29/10/2026",
