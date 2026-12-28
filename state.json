@@ -4,10 +4,10 @@
   "failures": 0
  },
  "meta": {
-  "core_sha": "4ca853fa837ddb028e564765deb7fd56e0bf25d7",
+  "core_sha": "8645a41fa3cd37350330e757117379ac95480baa",
   "last_list_count": 23,
-  "last_success": "2026-12-28T06:23:53Z",
-  "last_write": "2026-12-28T06:23:53Z"
+  "last_success": "2026-12-28T17:45:20Z",
+  "last_write": "2026-12-28T17:45:20Z"
  },
  "tenders": {
   "NDP01101/26": {
@@ -3502,7 +3502,7 @@
    "deadline": "",
    "first_seen": "2026-12-20T16:08:10Z",
    "id": "NDP1156/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3534,7 +3534,7 @@
    "deadline": "",
    "first_seen": "2026-12-21T15:12:25Z",
    "id": "NDP1158/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3566,7 +3566,7 @@
    "deadline": "",
    "first_seen": "2026-12-23T14:53:42Z",
    "id": "NDP1162/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3582,7 +3582,7 @@
    "deadline": "",
    "first_seen": "2026-12-23T14:53:42Z",
    "id": "NDP1163/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3598,7 +3598,7 @@
    "deadline": "",
    "first_seen": "2026-12-24T08:49:34Z",
    "id": "NDP1164/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3614,7 +3614,7 @@
    "deadline": "",
    "first_seen": "2026-12-24T08:49:34Z",
    "id": "NDP1165/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3630,7 +3630,7 @@
    "deadline": "",
    "first_seen": "2026-12-24T08:49:34Z",
    "id": "NDP1166/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3646,7 +3646,7 @@
    "deadline": "",
    "first_seen": "2026-12-24T16:28:21Z",
    "id": "NDP1167/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3678,7 +3678,7 @@
    "deadline": "",
    "first_seen": "2026-12-24T16:28:21Z",
    "id": "NDP1169/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3694,7 +3694,7 @@
    "deadline": "",
    "first_seen": "2026-12-27T14:32:17Z",
    "id": "NDP1171/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3710,7 +3710,7 @@
    "deadline": "",
    "first_seen": "2026-12-27T14:32:17Z",
    "id": "NDP1172/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -3721,6 +3721,54 @@
    "status": "",
    "title": "INUPCO – تأمين مستلزامات طبية منصة السوق الألكتروني عبر",
    "url": "https://www.nupco.com/tender/inupco-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d8%a7%d9%85%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a3%d9%84/"
+  },
+  "NDP1175/26": {
+   "deadline": "",
+   "first_seen": "2026-12-28T17:45:20Z",
+   "id": "NDP1175/26",
+   "last_seen": "2026-12-28T17:45:20Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين بنود المختبرات الطبية للسوق الإلكتروني",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a8%d9%86%d9%88%d8%af-%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d9%84%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a5/"
+  },
+  "NDP1176/26": {
+   "deadline": "",
+   "first_seen": "2026-12-28T17:45:20Z",
+   "id": "NDP1176/26",
+   "last_seen": "2026-12-28T17:45:20Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين الأحذية الطبية لمرضى السكري لموسم الحج 1448هـ",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%a3%d8%ad%d8%b0%d9%8a%d8%a9-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d9%84%d9%85%d8%b1%d8%b6%d9%89-%d8%a7%d9%84%d8%b3%d9%83%d8%b1%d9%8a-%d9%84%d9%85%d9%88/"
+  },
+  "NDP1178/26": {
+   "deadline": "",
+   "first_seen": "2026-12-28T17:45:20Z",
+   "id": "NDP1178/26",
+   "last_seen": "2026-12-28T17:45:20Z",
+   "notified": {
+    "deadline": "",
+    "opening": "",
+    "status": ""
+   },
+   "opening": "",
+   "source": "list",
+   "status": "",
+   "title": "تأمين البنود الصفرية للمستلزمات الطبية",
+   "url": "https://www.nupco.com/tender/%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d8%af-%d8%a7%d9%84%d8%b5%d9%81%d8%b1%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d8%b3%d8%aa%d9%84%d8%b2%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8/"
   },
   "NPT0001/23": {
    "deadline": "Tue, 06/06/2023",
@@ -4126,7 +4174,7 @@
    "deadline": "Tue, 06/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0016/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Tue, 06/10/2026",
     "opening": "Wed, 07/10/2026",
@@ -4174,7 +4222,7 @@
    "deadline": "Tue, 20/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0018/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Tue, 20/10/2026",
     "opening": "Wed, 21/10/2026",
@@ -4270,7 +4318,7 @@
    "deadline": "Tue, 29/09/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0020/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Tue, 29/09/2026",
     "opening": "Wed, 30/09/2026",
@@ -4638,7 +4686,7 @@
    "deadline": "Sun, 18/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0030/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Sun, 18/10/2026",
     "opening": "Mon, 19/10/2026",
@@ -4670,7 +4718,7 @@
    "deadline": "Tue, 27/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0031/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Tue, 27/10/2026",
     "opening": "Wed, 28/10/2026",
@@ -4686,7 +4734,7 @@
    "deadline": "Sun, 25/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0032/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Sun, 25/10/2026",
     "opening": "Mon, 26/10/2026",
@@ -4878,7 +4926,7 @@
    "deadline": "",
    "first_seen": "2026-10-25T13:16:26Z",
    "id": "NPT0040/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "",
     "opening": "",
@@ -4942,7 +4990,7 @@
    "deadline": "Sun, 20/09/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0042/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "Sun, 20/09/2026",
     "opening": "Mon, 21/09/2026",
@@ -5102,7 +5150,7 @@
    "deadline": "الأربعاء, 28/10/2026",
    "first_seen": "2026-10-08T15:26:29Z",
    "id": "NPT0048/26",
-   "last_seen": "2026-12-28T06:23:53Z",
+   "last_seen": "2026-12-28T17:45:20Z",
    "notified": {
     "deadline": "الأربعاء, 28/10/2026",
     "opening": "الخميس, 29/10/2026",
